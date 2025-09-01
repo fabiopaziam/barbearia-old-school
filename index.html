@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barbearia Old School</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    /* Paleta de cores old school */
+    :root {
+      --cor-primaria: #1c1c1c;   /* Preto grafite */
+      --cor-secundaria: #8b5e3c; /* Marrom vintage */
+      --cor-detalhe: #d4af37;    /* Dourado */
+      --cor-clara: #f4f4f4;      /* Bege claro */
+    }
+
+    body {
+      font-family: 'Georgia', serif;
+      background-color: var(--cor-clara);
+      color: var(--cor-primaria);
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: var(--cor-primaria) !important;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      color: var(--cor-detalhe) !important;
+      font-size: 1.3rem;
+    }
+    .nav-link {
+      color: var(--cor-clara) !important;
+      transition: color 0.3s;
+    }
+    .nav-link:hover {
+      color: var(--cor-detalhe) !important;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('https://images.unsplash.com/photo-1622286342229-4af0fba4a4d8?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      color: var(--cor-detalhe);
+    }
+    .hero p {
+      font-size: 1.2rem;
+    }
+
+    /* Seções */
+    section {
+      padding: 60px 20px;
+    }
+    h2 {
+      color: var(--cor-secundaria);
+      margin-bottom: 30px;
+    }
+
+    /* Card Serviços */
+    .card {
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .card-title {
+      color: var(--cor-primaria);
+      font-weight: bold;
+    }
+    .btn-custom {
+      background-color: var(--cor-detalhe);
+      color: black;
+      font-weight: bold;
+    }
+    .btn-custom:hover {
+      background-color: var(--cor-secundaria);
+      color: white;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--cor-primaria);
+      color: var(--cor-clara);
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="img/logo-oldschool.png" alt="Logo Barbearia Old School" width="50" class="me-2">
+        Barbearia Old School
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Início</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <h1>Barbearia Old School</h1>
+    <p>Tradição, estilo e personalidade em cada corte</p>
+    <a href="#servicos" class="btn btn-custom mt-3">Conheça nossos serviços</a>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="container">
+    <h2 class="text-center">Sobre Nós</h2>
+    <p class="text-center">
+      A Barbearia Old School resgata o estilo clássico das barbearias tradicionais, oferecendo cortes, barba e cuidados masculinos com um toque de elegância e autenticidade.
+    </p>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="container">
+    <h2 class="text-center">Nossos Serviços</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card p-3">
+          <h5 class="card-title">Corte Clássico</h5>
+          <p class="card-text">Estilo retrô com acabamento impecável.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3">
+          <h5 class="card-title">Barba Completa</h5>
+          <p class="card-text">Navalha, toalha quente e hidratação.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3">
+          <h5 class="card-title">Pacote Old School</h5>
+          <p class="card-text">Cabelo + Barba + Estilo personalizado.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="container">
+    <h2 class="text-center">Fale Conosco</h2>
+    <form class="mx-auto" style="max-width: 600px;">
+      <div class="mb-3">
+        <label class="form-label">Nome</label>
+        <input type="text" class="form-control" placeholder="Digite seu nome">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Email</label>
+        <input type="email" class="form-control" placeholder="Digite seu email">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Mensagem</label>
+        <textarea class="form-control" rows="4" placeholder="Digite sua mensagem"></textarea>
+      </div>
+      <button type="submit" class="btn btn-custom">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Barbearia Old School - Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
